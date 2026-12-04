@@ -6610,6 +6610,24 @@
     "addenda": []
   },
   {
+    "code": "MLI",
+    "party": "Mali",
+    "version": "",
+    "status": "Active",
+    "submissionDate": "2026-12-03",
+    "ndcs": [
+      {
+        "title": "Mali NDC 3.0",
+        "fileType": "NDC",
+        "language": "French",
+        "encodedAbsUrl": "https://unfccc.int/sites/default/files/2026-12/CDN%203.0%20du%20Mali%20VF_Last_261126.pdf",
+        "originalFilename": "CDN 3.0 du Mali VF_Last_261126.pdf"
+      }
+    ],
+    "translations": [],
+    "addenda": []
+  },
+  {
     "code": "MLT",
     "party": "Malta",
     "version": "3",
