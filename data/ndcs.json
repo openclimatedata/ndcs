@@ -6995,7 +6995,15 @@
         "originalFilename": "NDC 3.0 M\u00e9xico_spanish.pdf"
       }
     ],
-    "translations": [],
+    "translations": [
+      {
+        "title": "Mexico NDC 3.0",
+        "fileType": "Translation",
+        "language": "English",
+        "encodedAbsUrl": "https://unfccc.int/sites/default/files/2026-12/Updated%20Mexicos%20NDC_Eng%203.0.pdf",
+        "originalFilename": "Updated Mexicos NDC_Eng 3.0.pdf"
+      }
+    ],
     "addenda": []
   },
   {
