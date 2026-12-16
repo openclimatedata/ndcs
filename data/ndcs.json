@@ -4529,7 +4529,15 @@
       }
     ],
     "translations": [],
-    "addenda": []
+    "addenda": [
+      {
+        "title": "Estrategia de inversio\u0301n y financiamiento de la NDC 3.0",
+        "fileType": "Addendum",
+        "language": "Spanish",
+        "encodedAbsUrl": "https://unfccc.int/sites/default/files/2026-12/Estrategia%20de%20inversio%CC%81n%20y%20financiamiento%20de%20la%20NDC%203.0.pdf",
+        "originalFilename": "Estrategia de inversio\u0301n y financiamiento de la NDC 3.0.pdf"
+      }
+    ]
   },
   {
     "code": "GIN",
